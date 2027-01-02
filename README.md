@@ -5,7 +5,7 @@ A curated list of awesome Ruby Security related resources.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-*List inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,623 | 🐛 102 | 📅 2026-09-02 list thing.*
+*List inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 562,882 | 🐛 101 | 📅 2026-09-02 list thing.*
 
 </div>
 <br/>
@@ -21,30 +21,30 @@ A curated list of awesome Ruby Security related resources.
 
 ## Web Framework Hardening
 
-* [Rack::Attack](https://github.com/kickstarter/rack-attack) ⭐ 5,764 | 🐛 21 | 🌐 Ruby | 📅 2026-11-12 - Middleware for blocking and throttling requests.
-* [secure-headers](https://github.com/twitter/secure_headers) ⭐ 3,231 | 🐛 13 | 🌐 Ruby | 📅 2026-12-02 - Manages application of security headers with many safe defaults.
+* [Rack::Attack](https://github.com/kickstarter/rack-attack) ⭐ 5,759 | 🐛 24 | 🌐 Ruby | 📅 2026-11-12 - Middleware for blocking and throttling requests.
+* [secure-headers](https://github.com/twitter/secure_headers) ⭐ 3,233 | 🐛 12 | 🌐 Ruby | 📅 2026-12-16 - Manages application of security headers with many safe defaults.
 
 ## Multi tools
 
 * [Ronin](https://github.com/ronin-rb/ronin) ⭐ 760 | 🐛 34 | 🌐 Ruby | 📅 2026-01-12 - Ronin is a free and Open Source Ruby toolkit for security research and development.
-* [Salus](https://github.com/coinbase/salus) ⭐ 31 | 🐛 42 | 🌐 HTML | 📅 2025-06-12 - Multi purpose security scanning tool supporting Ruby, Node, Python and Go.
+* [Salus](https://github.com/coinbase/salus) ⭐ 30 | 🐛 42 | 🌐 HTML | 📅 2025-06-12 - Multi purpose security scanning tool supporting Ruby, Node, Python and Go.
 * [Snyk](https://snyk.io) - Continuously and automatically finds & fixes vulnerabilities for Ruby and other languages.
 
 ## Static Code Analysis
 
-* [git-secrets](https://github.com/awslabs/git-secrets) ⭐ 13,451 | 🐛 132 | 🌐 Shell | 📅 2025-09-17 - Prevents you from committing secrets and credentials into git repositories.
-* [brakeman](https://github.com/presidentbeef/brakeman) ⭐ 7,294 | 🐛 123 | 🌐 Ruby | 📅 2026-11-20 - A static analysis security vulnerability scanner for Ruby on Rails applications.
-* [rails\_best\_practices](https://github.com/flyerhzm/rails_best_practices) ⭐ 4,157 | 🐛 61 | 🌐 Ruby | 📅 2026-12-03 - A static code analyzer for Ruby on Rails applications that finds - among other things - common patterns that might lead to security vulnerabilities.
-* [Bearer](https://github.com/Bearer/bearer) ⭐ 2,805 | 🐛 31 | 🌐 Go | 📅 2026-11-30 - A code security scanning tool (SAST) to discover, filter and prioritize security and privacy risks.
-* [DevSkim](https://github.com/Microsoft/DevSkim) ⭐ 1,019 | 🐛 71 | 🌐 C# | 📅 2026-11-13 - DevSkim is a set of IDE plugins and rules that provide security "linting" capabilities. Also has support for CLI so it can be integrated into CI/CD pipeline.
-* [dawnscanner](https://github.com/thesp0nge/dawnscanner) ⭐ 746 | 🐛 24 | 🌐 Ruby | 📅 2024-03-02 - A static analysis security scanner for ruby applications. It supports Sinatra, Padrino and Ruby on Rails frameworks.
-* [ban-sensitive-files](https://github.com/bahmutov/ban-sensitive-files) ⭐ 69 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-02 - Checks filenames to be committed against a library of filename rules to prevent storing sensitive files in Git. Checks some files for sensitive contents (for example authToken inside .npmrc file).
+* [git-secrets](https://github.com/awslabs/git-secrets) ⭐ 13,475 | 🐛 133 | 🌐 Shell | 📅 2025-09-17 - Prevents you from committing secrets and credentials into git repositories.
+* [brakeman](https://github.com/presidentbeef/brakeman) ⭐ 7,303 | 🐛 120 | 🌐 Ruby | 📅 2026-12-30 - A static analysis security vulnerability scanner for Ruby on Rails applications.
+* [rails\_best\_practices](https://github.com/flyerhzm/rails_best_practices) ⭐ 4,155 | 🐛 60 | 🌐 Ruby | 📅 2026-12-30 - A static code analyzer for Ruby on Rails applications that finds - among other things - common patterns that might lead to security vulnerabilities.
+* [Bearer](https://github.com/Bearer/bearer) ⭐ 2,826 | 🐛 31 | 🌐 Go | 📅 2026-12-31 - A code security scanning tool (SAST) to discover, filter and prioritize security and privacy risks.
+* [DevSkim](https://github.com/Microsoft/DevSkim) ⭐ 1,021 | 🐛 71 | 🌐 C# | 📅 2026-11-13 - DevSkim is a set of IDE plugins and rules that provide security "linting" capabilities. Also has support for CLI so it can be integrated into CI/CD pipeline.
+* [dawnscanner](https://github.com/thesp0nge/dawnscanner) ⭐ 747 | 🐛 24 | 🌐 Ruby | 📅 2024-03-02 - A static analysis security scanner for ruby applications. It supports Sinatra, Padrino and Ruby on Rails frameworks.
+* [ban-sensitive-files](https://github.com/bahmutov/ban-sensitive-files) ⭐ 69 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-19 - Checks filenames to be committed against a library of filename rules to prevent storing sensitive files in Git. Checks some files for sensitive contents (for example authToken inside .npmrc file).
 * [rubocop-gitlab-security](https://gitlab.com/gitlab-org/rubocop-gitlab-security) - A set of rules to extend rubocop with additional security rules.
 * [Rails Application Routes Parser](https://gist.github.com/Splint3r7/198a3f8f19f20c28fff44993427012c3) - A script that print out ruby on rails application routes/URLs.
 
 ## Vulnerabilities and Security Advisories
 
-* [ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db) ⭐ 1,082 | 🐛 6 | 🌐 Ruby | 📅 2026-12-01 - Open source database of security advisories that are relevant to Ruby libraries.
+* [ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db) ⭐ 1,090 | 🐛 11 | 🌐 Ruby | 📅 2027-01-01 - Open source database of security advisories that are relevant to Ruby libraries.
 * [GemScanner](https://github.com/Splint3r7/GemScanner) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2021-03-30 - GemScanner identifies depreciated versions of gems in your ruby on rails project.
 * [bundler-audit](https://rubygems.org/gems/bundler-audit) - Patch-level verification for Ruby apps.
 
@@ -57,10 +57,10 @@ A curated list of awesome Ruby Security related resources.
 
 ## Articles & Guides
 
-* [Zen Rails Security Checklist](https://github.com/brunofacca/zen-rails-security-checklist#memcached-security) ⭐ 1,808 | 🐛 1 | 🌐 Ruby | 📅 2020-03-09 - A well-documented Rails security checklist.
-* [Rails security checklist](https://github.com/eliotsykes/rails-security-checklist) ⭐ 1,361 | 🐛 92 | 🌐 Ruby | 📅 2022-07-17 - 🔑 Community-driven Rails Security Checklist.
-* [Rails security best practices](https://github.com/ankane/secure_rails) ⭐ 1,066 | 🐛 1 | 📅 2025-07-26 - A good overview of usefull things to look out for when working with Rails.
-* [Rubyfu](https://rubyfu.net/) - Offensive security book for rubyist ([Source](https://github.com/rubyfu/RubyFu) ⭐ 359 | 🐛 3 | 🌐 CSS | 📅 2023-08-07)
+* [Zen Rails Security Checklist](https://github.com/brunofacca/zen-rails-security-checklist#memcached-security) ⭐ 1,807 | 🐛 2 | 🌐 Ruby | 📅 2020-03-09 - A well-documented Rails security checklist.
+* [Rails security checklist](https://github.com/eliotsykes/rails-security-checklist) ⭐ 1,362 | 🐛 93 | 🌐 Ruby | 📅 2022-07-17 - 🔑 Community-driven Rails Security Checklist.
+* [Rails security best practices](https://github.com/ankane/secure_rails) ⭐ 1,066 | 🐛 1 | 📅 2026-12-09 - A good overview of usefull things to look out for when working with Rails.
+* [Rubyfu](https://rubyfu.net/) - Offensive security book for rubyist ([Source](https://github.com/rubyfu/RubyFu) ⭐ 361 | 🐛 3 | 🌐 CSS | 📅 2023-08-07)
 * [Rails Security Guides](https://guides.rubyonrails.org/security.html) - The essentials to read when dealing with Rails Applications.
 * [Securing Ruby and Rails Apps](https://www.occamslabs.com/blog/securing-your-ruby-and-rails-codebase) - Applying static code analysis and dependency checking in your CI/CD pipeline.
 * [OWASP Ruby on Rails Cheatsheet](https://www.owasp.org/index.php/Ruby_on_Rails_Cheatsheet) - This Cheatsheet intends to provide quick basic Ruby on Rails security tips for developers. It complements, augments or emphasizes points brought up in the rails security guide from [rails core](https://guides.rubyonrails.org/security.html).
@@ -94,4 +94,4 @@ say *hi* on [Twitter](https://twitter.com/pxlpnk)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
